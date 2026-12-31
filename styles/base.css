@@ -69,3 +69,23 @@ a {
   display: inline-block;
   padding: var(--space-2) var(--space-3);
 }
+
+#theme-toggle {
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  cursor: pointer;
+}
+
+#theme-toggle:hover {
+  border-color: var(--color-accent);
+}
+
+#theme-toggle:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}

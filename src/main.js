@@ -1,3 +1,4 @@
+import { initThemeSwitcher } from "./ui/theme.js";
 async function init() {
   const app = document.getElementById("app");
   if (!app) {
@@ -30,4 +31,5 @@ async function init() {
   }
 }
 
+initThemeSwitcher();
 init();
